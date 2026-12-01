@@ -186,7 +186,7 @@
     'pastors': 'Our Pastors | Messiah Fellowship Vijayawada',
     'medical': 'Medical Ministry & Free Health Camps | Messiah Fellowship',
     'men': "Men's Ministry | Messiah Fellowship Vijayawada",
-    'prayer': 'Global Prayer Tower | Messiah Fellowship',
+    'prayer': 'Prayer Tower & Healing Prayer | Messiah Fellowship Vijayawada',
     'vegetables': 'Vegetable Distribution Program | Messiah Fellowship',
     'widowcare': 'Widow Care Ministry | Messiah Fellowship Vijayawada',
     'women': "Women's Ministry | Messiah Fellowship Vijayawada",

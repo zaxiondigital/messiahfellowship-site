@@ -691,3 +691,7 @@ img.main-imgs[src*="matrimony-hero"]:not(#_)          { object-position: 50% 90%
   margin-right: auto !important;
   text-wrap: balance;
 }
+
+/* Home About: the Telugu paragraph shares a text node with the one before it
+   (tools/keywords-copy-2.pl), separated by a blank line shown here */
+app-homepage:not(#_) .about-section > p.desc:last-of-type { white-space: pre-line; }
