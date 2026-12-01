@@ -305,6 +305,17 @@
     a.textContent = 'Privacy Policy';
     s.appendChild(a);
     fb.appendChild(s);
+    // credit line under the copyright
+    var c = document.createElement('span');
+    c.className = 'mf-credit';
+    c.appendChild(document.createTextNode('Designed & developed by '));
+    var z = document.createElement('a');
+    z.href = 'https://www.zaxiondigital.com';
+    z.target = '_blank';
+    z.rel = 'noopener';
+    z.textContent = 'Zaxion Digital';
+    c.appendChild(z);
+    fb.appendChild(c);
     return true;
   }
   var legalTries = 0, legalTimer = setInterval(function () {

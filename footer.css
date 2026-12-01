@@ -435,6 +435,16 @@ app-footer:not(#_) .footer-bottom .mf-legal a { color: inherit !important; text-
 app-footer:not(#_) .footer-bottom .mf-legal a:hover,
 app-footer:not(#_) .footer-bottom .mf-legal a:focus-visible { color: #fff !important; }
 
+/* "Designed & developed by Zaxion Digital" credit, on its own line (added by nav-menu.js) */
+app-footer:not(#_) .footer-bottom .mf-credit { display: block; margin-top: 6px; font-size: 12px; opacity: .8; }
+app-footer:not(#_) .footer-bottom .mf-credit a { color: inherit !important; text-decoration: none !important; font-weight: 600; }
+app-footer:not(#_) .footer-bottom .mf-credit a:hover,
+app-footer:not(#_) .footer-bottom .mf-credit a:focus-visible { color: #fff !important; text-decoration: underline !important; text-underline-offset: 2px; }
+/* phones: keep the last line clear of the floating WhatsApp button (60px + 24px from the bottom) */
+@media (max-width: 640px) {
+  app-footer:not(#_) .footer-bottom.footer-bottom { padding-bottom: 96px !important; }
+}
+
 /* iPhone: if iOS still auto-links a phone number, email or address, keep the site's
    own colours (our footer and Contact page already make them tap-to-call / email) */
 a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font: inherit !important; }
