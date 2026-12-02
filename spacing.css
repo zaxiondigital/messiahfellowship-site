@@ -692,6 +692,90 @@ img.main-imgs[src*="matrimony-hero"]:not(#_)          { object-position: 50% 90%
   text-wrap: balance;
 }
 
-/* Home About: the Telugu paragraph shares a text node with the one before it
-   (tools/keywords-copy-2.pl), separated by a blank line shown here */
-app-homepage:not(#_) .about-section > p.desc:last-of-type { white-space: pre-line; }
+/* =====================================================================
+   Home About block (Dec 2026, tools/about-grid.js): a maroon panel with
+   church photo | English text  /  worship photo | Telugu card.
+   Laptop/desktop/tablet ≥ 900px: 2 × 2 grid. Phones: stacked in that order.
+   ===================================================================== */
+app-homepage:not(#_) .about-section .mf-about {
+  --mfa-gap: clamp(14px, 1.8vw, 22px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--mfa-gap);
+  max-width: 1240px;
+  margin: var(--sp-6, 32px) auto 0;
+  padding: var(--mfa-gap);
+  box-sizing: border-box;
+  background: var(--color-maroon-700, #6a1c44);
+  border-radius: 24px;
+  text-align: left;
+}
+app-homepage:not(#_) .about-section .mf-about-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .08);
+}
+app-homepage:not(#_) .about-section .mf-about-img[src*="church-building"] { object-position: 50% 40%; }
+app-homepage:not(#_) .about-section .mf-about-img[src*="sunday-worship"]  { object-position: 30% 45%; }
+
+/* English and Telugu cards (same cream card) */
+app-homepage:not(#_) .about-section .mf-about-en {
+  padding: clamp(20px, 2.6vw, 34px);
+  background: #fbf7f1;
+  border-radius: 16px;
+}
+app-homepage:not(#_) .about-section .mf-about-en > p.desc {
+  color: var(--color-ink, #1c1719) !important;
+  text-align: left !important;
+  max-width: none !important;
+  margin: 0 0 14px !important;
+}
+app-homepage:not(#_) .about-section .mf-about-en > .cta-btn { display: inline-block; margin: 8px 0 0 !important; }
+
+app-homepage:not(#_) .about-section .mf-about-te {
+  display: flex;
+  align-items: center;
+  padding: clamp(20px, 2.6vw, 34px);
+  background: #fbf7f1;
+  border-radius: 16px;
+}
+app-homepage:not(#_) .about-section .mf-about-te > p.mf-te {
+  margin: 0 !important;
+  max-width: none !important;
+  text-align: left !important;
+  color: var(--color-ink, #1c1719) !important;
+  font-size: clamp(15px, 1.25vw, 17px) !important;
+  line-height: 1.9 !important;
+}
+
+@media (min-width: 900px) {
+  app-homepage:not(#_) .about-section .mf-about { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  app-homepage:not(#_) .about-section .mf-about-img { aspect-ratio: auto; min-height: 300px; }
+}
+
+/* heading above the About panel (tools/about-heading.js) */
+app-homepage:not(#_) .about-section .mf-about-title {
+  margin: var(--sp-7, 56px) auto 0 !important;
+  font-family: var(--font-display, "Playfair Display", Georgia, serif) !important;
+  font-size: clamp(28px, 3.2vw, 42px) !important;
+  font-weight: 500 !important;
+  line-height: 1.15 !important;
+  color: var(--color-maroon-900, #4c1532) !important;
+  text-align: center !important;
+  text-wrap: balance;
+}
+app-homepage:not(#_) .about-section .mf-about-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin: 14px auto 0;
+  border-radius: 2px;
+  background: var(--color-gold-400, #bf9f55);
+}
+app-homepage:not(#_) .about-section .mf-about-title + .mf-about { margin-top: var(--sp-6, 28px); }
