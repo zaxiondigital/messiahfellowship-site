@@ -30,7 +30,11 @@ sub replace_nth { my ($tref, $old, $new, $nth) = @_;
 
 my %text = map { $_ => slurp($html{$_}) } keys %html;
 my $jstext = slurp($js);
-open my $spec, '<:encoding(UTF-8)', "$root/tools/content-fixes.tsv" or die $!;
+# optional spec file argument (default tools/content-fixes.tsv). Specs are applied
+# once: some fixes append text, so re-running an applied spec would repeat it.
+my ($specfile) = grep { !/^--/ } @ARGV;
+$specfile //= "$root/tools/content-fixes.tsv";
+open my $spec, '<:encoding(UTF-8)', $specfile or die "$specfile: $!";
 my ($ok, $bad) = (0, 0);
 while (my $line = <$spec>) {
   chomp $line; $line =~ s/\r$//; next if $line =~ /^\s*(#|$)/;

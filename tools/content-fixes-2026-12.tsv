@@ -1,0 +1,29 @@
+# Content review, December 2026 (apply once: perl tools/apply-content-fixes.pl tools/content-fixes-2026-12.tsv)
+# columns (TAB separated): pages | html_nth | js_nth | old text | new text
+# ---- one time format everywhere: 8:00 AM ----
+youth	0	0	Every Second Saturday 6:00pm	Second Saturday of every month, 6:00 PM
+youth	0	0	We meet every second Saturday at 6:00pm	We meet on the second Saturday of every month at 6:00 PM
+home	0	0	Second Saturday 6:00pm	Second Saturday of every month, 6:00 PM
+home	0	0	Second Tuesday monthly	Second Tuesday of every month
+home	0	0	Wednesdays 5:00am	Wednesdays, 5:00 AM
+home	0	0	Sunday 8:00am & 10:30am	Sundays, 8:00 AM & 10:30 AM
+home	0	0	Every day 7:00am to 7:00pm	Every day, 7:00 AM – 7:00 PM
+men	0	0	Wednesday, 5:00am	Wednesday, 5:00 AM
+prayer	0	0	7:00am to 7:00pm, every day	7:00 AM – 7:00 PM, every day
+pastors	0	-	Sundays at 8:00am, 10:30am & 6:00pm	Sundays at 8:00 AM, 10:30 AM & 6:00 PM
+# ---- wording ----
+home	0	0	Know More	Learn More
+home	0	0	Sharing God's love	Sharing God’s love
+men	0	-	>Men's</div>	>Men’s</div>
+men	-	0	d(11,"Men's")	d(11,"Men’s")
+about	0	0	John 3:16 Ephesians 2:8–10	John 3:16; Ephesians 2:8–10
+widowcare	0	0	holy dwelling - Psalm 68:5	holy dwelling. – Psalm 68:5
+# ---- Women: the last three paragraphs repeated the first ones ----
+women	0	0	We seek to lead women into a deeper relationship with Jesus Christ, helping them grow spiritually and live out their faith in everyday life.	Our gatherings include worship, Bible study, prayer for one another and testimonies of God’s faithfulness.
+women	0	0	Through teaching, fellowship, and prayer, women are encouraged to strengthen their walk with God and become godly influences in their homes and communities.	Whether you are a young mother, a working woman or a grandmother, you will find a warm welcome and friends to pray with.
+women	0	0	At Messiah Fellowship, women from all backgrounds come together to support one another and build strong families and communities.	Every woman is welcome. To know the time of the next meeting, call the church office on 9494 7676 33.
+# ---- page descriptions that promised something the page doesn't have ----
+contact	0	-	Find service times, phone number 9494 7676 33 and directions.	Find our phone number 9494 7676 33, email and directions.
+bible-college	0	-	Messiah Fellowship Bible College equips men and women	Messiah Bible College, a ministry of Messiah Fellowship, equips men and women
+# ---- Privacy: online giving is not live yet ----
+privacy	0	-	if you give online, your payment is handled securely by our payment partner. The church does not receive or store your card, UPI PIN or bank login details.	online giving is not available on this website yet. When it is added, payments will be handled securely by a payment partner, and the church will never receive or store your card, UPI PIN or bank login details.

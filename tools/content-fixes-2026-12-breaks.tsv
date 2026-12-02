@@ -1,0 +1,24 @@
+# Line-break fixes, December 2026 (apply once: perl tools/apply-content-fixes.pl tools/content-fixes-2026-12-breaks.tsv)
+# A non-breaking space keeps the last two words together where a single word
+# was left alone on the last line. Columns: pages | html_nth | js_nth | old | new
+home,about	0	0	 Christ-Centered, Spirit-Led and 	 Christ-Centered, Spirit-Led 
+home,about	0	0	 Community-Driven. 	 and Community-Driven. 
+about	0	0	burial, and resurrection.	burial, and resurrection.
+bible-college	0	0	theology, and ministry leadership	theology, and ministry leadership
+children	0	0	confident and Christ-centered individuals.	confident and Christ-centered individuals.
+floodrelief	0	0	water for safe consumption	water for safe consumption
+kamalaarts	0	0	independence and self-reliance.	independence and self-reliance.
+medical	0	0	medicines based on prescriptions	medicines based on prescriptions
+vegetables	0	0	by volunteers and well-wishers	by volunteers and well-wishers
+apply	0	-	campus & A/C classrooms	campus & A/C classrooms
+privacy	0	-	correct or delete your information.	correct or delete your information.
+# ---- second pass (360–414 px phones) ----
+bible-college	0	0	with wisdom and compassion.	with wisdom and compassion.
+floodrelief	0	0	relief and encouragement.	relief and encouragement.
+medical	0	0	through qualified professionals.	through qualified professionals.
+medical	0	0	in a welcoming environment	in a welcoming environment
+vegetables	0	0	without any discrimination	without any discrimination
+apply	0	-	help with admissions.	help with admissions.
+pastors	0	-	Shepherds of Messiah Fellowship	Shepherds of Messiah Fellowship
+privacy	0	-	use it for advertising.	use it for advertising.
+privacy	0	-	process Bible College applications.	process Bible College applications.

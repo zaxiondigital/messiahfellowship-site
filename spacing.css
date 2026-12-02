@@ -779,3 +779,16 @@ app-homepage:not(#_) .about-section .mf-about-title::after {
   background: var(--color-gold-400, #bf9f55);
 }
 app-homepage:not(#_) .about-section .mf-about-title + .mf-about { margin-top: var(--sp-6, 28px); }
+
+/* =====================================================================
+   Line breaks (Dec 2026 content review): no single word left alone on the
+   last line of a paragraph, and headings split into even lines.
+   Browsers without support simply wrap as before.
+   ===================================================================== */
+p, li, blockquote, figcaption, .desc, .sub-text, .text-content { text-wrap: pretty; }
+h1, h2, h3, h4, h5, .main-heading, .main-headings, .sub-heading, .tagline { text-wrap: balance; }
+/* Phones: headings written as two lines on desktop re-flow freely (balanced),
+   so a forced break doesn't leave one or two words alone */
+@media (max-width: 640px) {
+  h1 br, h2 br, .main-headings br, .main-heading br { display: none; }
+}
