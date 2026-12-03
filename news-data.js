@@ -13,6 +13,12 @@ window.MF_NEWS = [
   {
     date: '2026-11-27', paper: 'Eenadu', edition: 'Andhra Pradesh edition · Vasundhara (women’s page)',
     img: 'images/news/2026-11-27-eenadu-jyothi-sajja.webp', w: 614, h: 1280, topic: 'Kamala Arts & Craft',
+    // featured: shown full width with a highlighted quote beside the clipping
+    featured: true,
+    quote: 'What I do may be small, but for some families it is a big change.',
+    quoteTe: 'నేను చేసేది చిన్నదే కావచ్చు… కానీ కొన్ని కుటుంబాలకు అదే చాలా పెద్ద మార్పు.',
+    quoteBy: 'Mrs. Sajja Jyothi',
+    quoteRole: 'Pastor, Messiah Fellowship · Founder, Kamala Arts & Craft Centre',
     title: 'A light in the lives of those women: Jyothi Sajja',
     text: [
       'Some are single women. Others have husbands addicted to alcohol and are holding the family together themselves. Jyothi Sajja is showing such women a way to earn a living and filling their lives with light.',

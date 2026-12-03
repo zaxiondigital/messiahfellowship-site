@@ -104,7 +104,30 @@
     body.appendChild(more);
     var meta = el('p', 'mf-news-meta', item.paper + ' · ' + item.edition + (item.topic ? ' · ' + item.topic : ''));
     body.appendChild(meta);
-    a.appendChild(body);
+
+    if (item.featured && item.quote) {                 // full-width card: clipping | quote + translation
+      a.classList.add('mf-news-card--feature');
+      var side = el('div', 'mf-news-side');
+      var q = el('figure', 'mf-news-quote');
+      q.appendChild(el('span', 'mf-news-quote-mark', '“'));
+      var bq = el('blockquote');
+      bq.appendChild(el('p', 'mf-news-quote-en', item.quote));
+      if (item.quoteTe) { var te = el('p', 'mf-news-quote-te', item.quoteTe); te.lang = 'te'; bq.appendChild(te); }
+      q.appendChild(bq);
+      q.appendChild(el('span', 'mf-news-quote-line'));
+      var by = el('figcaption');
+      by.appendChild(el('strong', null, item.quoteBy));
+      if (item.quoteRole) by.appendChild(el('span', null, item.quoteRole));
+      q.appendChild(by);
+      side.appendChild(q);
+      side.appendChild(body);
+      var row = el('div', 'mf-news-feature');
+      row.appendChild(clip);
+      row.appendChild(side);
+      a.appendChild(row);
+    } else {
+      a.appendChild(body);
+    }
     a._fit = function () {                     // fold only long translations (well over ~21 lines' worth)
       if (text.classList.contains('is-open')) return;
       text.classList.remove('is-clamped');
