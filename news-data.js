@@ -1,0 +1,190 @@
+/* =====================================================================
+   Messiah Fellowship – In the News: list of newspaper clippings.
+   Shown on /inthenews by news.js (newest first, filtered by year/month).
+
+   TO ADD A CLIPPING:
+   1. Save the clipping image in images/news/ (name it date-paper-topic.webp).
+   2. Copy one { ... } block below, paste it at the top of the list and
+      change the details. "date" is the newspaper date, YYYY-MM-DD.
+   3. "text" is the English translation, one "..." line per paragraph.
+      "caption" is the translated photo caption (leave it out if none).
+   ===================================================================== */
+window.MF_NEWS = [
+  {
+    date: '2026-11-27', paper: 'Eenadu', edition: 'Andhra Pradesh edition · Vasundhara (women’s page)',
+    img: 'images/news/2026-11-27-eenadu-jyothi-sajja.webp', w: 614, h: 1280, topic: 'Kamala Arts & Craft',
+    title: 'A light in the lives of those women: Jyothi Sajja',
+    text: [
+      'Some are single women. Others have husbands addicted to alcohol and are holding the family together themselves. Jyothi Sajja is showing such women a way to earn a living and filling their lives with light.',
+      '“A small opportunity, a place to learn and someone to encourage them: that is all it takes. I believe many lives can be made easier this way. I was born in Vijayawada, and my parents were in Christian ministry. Though we were a middle-class family, I studied for my BA and MA in America on scholarships. After marriage I came back home. Around me I saw so many poor women, and I felt I should do something for them in my own way. Not just give help, but help them stand on their own feet.',
+      'Many women know a little tailoring, so I wanted to give them proper skills. With my husband’s encouragement, I started the Kamala Arts & Craft Centre in 2016. With the help of experienced teachers we began teaching tailoring, three months per batch. So far we have taught 19 batches of up to 80 women each, nearly 1,600 women in all. We have also given sewing machines to about 1,000 of the poorest women, and everyone who completes the training receives a certificate. Some of our trainees have disabilities. Some now take tailoring orders at home, others have opened boutiques. They earn ₹15,000–20,000 a month and support their families. Women come not only from Vijayawada but from the surrounding areas too.',
+      'Every year in February and October we hold free medical camps. We arrange check-ups for the poor and give medicines free. Many people asked me, ‘Why do all this for people you don’t even know?’ But I keep going. When women are healthy, the home and society are healthy too; that is what I believe. What I do may be small, but for some families it is a big change. When a woman who has lost her husband, or whose husband’s drinking has left the family in debt, tells me ‘I have come out of my troubles’, it makes me very happy. During last month’s cyclone we gave vegetables, rice, groceries and clothes to 4,300 families. I help those who are hungry in whatever way I can. I believe it is their blessings that carry me forward.”',
+      '– Malipeddi Pranay, Vijayawada'
+    ]
+  },
+  {
+    date: '2026-10-16', paper: 'Andhra Jyothy', edition: 'NTR Vijayawada Main · Page 9',
+    img: 'images/news/2026-10-16-andhra-jyothy-vegetables.webp', w: 643, h: 633, topic: 'Vegetable distribution',
+    title: 'Vegetable kits distributed to 4,200 poor people',
+    text: [
+      'Autonagar, October 15 (Andhra Jyothy): Under the auspices of Messiah Fellowship on 100 Feet Road, Autonagar, free kits of eight kinds of vegetables were distributed on Thursday to about 4,200 very poor families.',
+      'Messiah Fellowship Chairman Dr. Sajja Ratna Kumar, Coordinator Sajja Jyothi and Chilakalapudi Papa Rao, Chairman of the State Agnikula Kshatriya Welfare and Development Corporation, distributed 18 tonnes of vegetables worth ₹4.5 lakh to the poor. 120 volunteers took part and handed out the vegetables. Several dignitaries attended the programme.'
+    ],
+    caption: 'Sajja Ratna Kumar, Jyothi and others giving a vegetable kit to an elderly woman.'
+  },
+  {
+    date: '2026-10-16', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/news/2026-10-16-eenadu-vegetables.webp', w: 615, h: 657, topic: 'Vegetable distribution',
+    title: 'Service programmes for all, beyond caste and religion',
+    text: [
+      'Autonagar, News Today: Messiah Fellowship carries out many service programmes for people of every caste and religion, said its chairman Sajja Ratna Kumar. On Thursday, about 20 tonnes of vegetables were given free to about 4,300 people at the church in Autonagar.',
+      'Speaking on the occasion, he said that with the prices of essential goods rising, the church was giving these to the poor as its share of help. He said the church already runs programmes such as tailoring training for women and free medical camps. Chilakalapudi Papa Rao, Chairman of the Agnikula Kshatriya Welfare and Development Corporation, the church’s coordinator Sajja Jyothi and 120 volunteers took part.'
+    ],
+    caption: 'Sajja Ratna Kumar, Jyothi and others distributing vegetables.'
+  },
+  {
+    date: '2026-10-13', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/news/2026-10-13-eenadu-sewing-machines.webp', w: 854, h: 624, topic: 'Kamala Arts & Craft',
+    title: 'Our goal is to give poor women financial support',
+    text: [
+      'Autonagar, News Today: Messiah Fellowship is working to give poor women financial support and a way to be self-employed, said its chairman Dr. Sajja Ratna Kumar.',
+      'At a programme held on Monday at the church premises on 100 Feet Road, Autonagar, Sajja Ratna Kumar and coordinator Jyothi gave certificates to 70 women who completed tailoring training, and free sewing machines to 20 of them. Ratna Kumar said that since 2016 the organisation has trained more than 1,500 women and given sewing machines to 1,200. Classes for the 20th batch begin on January 2; anyone interested can call 94947 67633.'
+    ],
+    caption: 'Ratna Kumar, Jyothi and others distributing sewing machines to women.'
+  },
+  {
+    date: '2026-10-13', paper: 'Andhra Jyothy', edition: 'NTR Vijayawada Main · Page 7',
+    img: 'images/news/2026-10-13-andhra-jyothy-certificates.webp', w: 418, h: 962, topic: 'Kamala Arts & Craft',
+    title: 'Certificates distributed',
+    text: [
+      'Autonagar, October 12 (Andhra Jyothy): On Monday evening, sewing machines and certificates were distributed at the Messiah Fellowship premises on 100 Feet Road, Autonagar.',
+      'The organisation’s chairman Dr. Sajja Ratna Kumar, together with Kamala Arts & Craft Training Center coordinator Sajja Jyothi, gave certificates to 70 women who completed tailoring training and 20 sewing machines to eligible poor women. He said the certificates went to the 19th batch, and that tailoring training for the 20th batch begins on January 2. Coordinator Sajja Jyothi, the tailoring teachers and others took part.'
+    ],
+    caption: 'Dr. Sajja Ratna Kumar and Jyothi giving certificates to women who completed tailoring training.'
+  },
+  {
+    date: '2026-10-12', paper: 'Sakshi', edition: 'Vijayawada East · Page 11',
+    img: 'images/news/2026-10-12-sakshi-sewing-machines.webp', w: 374, h: 1162, topic: 'Kamala Arts & Craft',
+    title: 'Support for the economic progress of the poor',
+    text: [
+      'Autonagar (Vijayawada East): Messiah Fellowship Church is working especially for very poor women in society, said its chairman Pastor Sajja Ratna Kumar. On Monday, at the church premises on 100 Feet Road, Autonagar, Pastor Sajja Ratna Kumar and Sajja Jyothi gave sewing machines to 20 women and certificates to 70 women who completed the free tailoring training.',
+      'Speaking on the occasion, Ratna Kumar said that since 2016 more than 1,200 women have received tailoring training. The 19th batch began on June 30 this year and finished on October 8, and classes for the 20th batch will begin on January 2 next year. He asked people in and around Vijayawada to use this opportunity; anyone interested can call 94947 67633. Tailoring teachers Krishnaveni, Samrajyam, Sujatha, Lily, Narasamma, Vasantha, Kanya, Anusha, Usha, T. Sujatha, Vijaya, B. Sujatha and Aruna took part.'
+    ]
+  },
+  {
+    date: '2026-04-04', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/eenadu1.jpg', w: 371, h: 328, topic: 'Good Friday',
+    title: 'Good Friday prayers across the city',
+    text: [
+      'Good Friday was observed across the city on Friday, remembering the sacrifice Jesus made for mankind. At Messiah Fellowship, Pastors Sajja Ratna Kumar and Jyothi gave the Good Friday message, and a large number of believers took part in the special prayers.'
+    ],
+    caption: 'Pastors Sajja Ratna Kumar and Jyothi giving the message; believers in prayer at Messiah Fellowship.'
+  },
+  {
+    date: '2026-04-03', paper: 'Sakshi', edition: 'Vijayawada East · Page 9',
+    img: 'images/sakshi2.jpg', w: 323, h: 483, topic: 'Good Friday',
+    title: 'Believers join Good Friday prayers in Autonagar',
+    text: [
+      'Autonagar (Vijayawada East): Special Good Friday prayers were held at Messiah Fellowship church on 100 Feet Road, Jawahar Autonagar. In his message, Pastor Sajja Ratna Kumar spoke about the cross and the love of Jesus, who gave His life for the sins of the people. Sajja Jyothi and many believers took part.'
+    ],
+    caption: 'Believers in prayer at Autonagar; Pastor Sajja Ratna Kumar giving the message.'
+  },
+  {
+    date: '2026-04-02', paper: 'Sakshi', edition: 'Vijayawada East · Page 11',
+    img: 'images/sakshi3.jpg', w: 251, h: 393, topic: 'Good Friday',
+    title: 'Good Friday special service today',
+    text: [
+      'Autonagar (Vijayawada East): For Good Friday, a special service will be held from 9 AM on Friday at Messiah Fellowship church on 100 Feet Road, Autonagar, said church pastor Dr. Sajja Ratna Kumar. After Christian songs, there will be a meditation on the seven words Jesus spoke on the cross. He invited Christians from Vijayawada and the surrounding areas to attend and receive God’s blessings.'
+    ]
+  },
+  {
+    date: '2026-03-19', paper: 'Andhra Jyothy', edition: 'NTR Vijayawada Main · Page 9',
+    img: 'images/abn1.jpg', w: 436, h: 304, topic: 'Vegetable distribution',
+    title: 'Vegetables distributed',
+    text: [
+      'Autonagar: On Wednesday, vegetables were distributed to poor families at the Messiah Fellowship office on 100 Feet Road, Autonagar, with MLA Gadde Rammohan handing them out. The programme was presided over by the organisation’s chairman Dr. Sajja Ratna Kumar. Coordinator Sajja Jyothi, Agnikula Kshatriya Corporation Chairman Chilakalapudi Papa Rao, D. Prasada Rao, Avanigadda Ramesh, M. Sekhar and others took part.'
+    ]
+  },
+  {
+    date: '2026-03-18', paper: 'Sakshi', edition: 'Vijayawada East · Page 3',
+    img: 'images/sakshi1.jpg', w: 435, h: 418, topic: 'Vegetable distribution',
+    title: 'Vegetables for 3,000 families',
+    text: [
+      'Autonagar (Vijayawada East): On Wednesday, Messiah Fellowship on 100 Feet Road, Autonagar, gave free vegetables to more than 3,000 families, handed out by the church’s pastor Sajja Ratna Kumar. Vegetables worth ₹3 lakh, including tomatoes, green chillies, cabbage, brinjal and gourds, were given from 7 to 10 AM to people from Vijayawada and the surrounding areas.',
+      'Speaking on the occasion, Pastor Ratna Kumar said the church serves the poor in many ways, including regular medical camps, and that he sees it as his responsibility to give back what God has given. Sister Sajja Jyothi, Lankapalli Koteswara Rao, Avanigadda Ramesh, Atluri Ravi Teja and Prem Chand took part.'
+    ],
+    caption: 'Pastor Ratna Kumar handing out vegetables.'
+  },
+  {
+    date: '2026-03-09', paper: 'Andhra Jyothy', edition: 'NTR Vijayawada Main · Page 7',
+    img: 'images/abn2.jpg', w: 290, h: 455, topic: 'Bible College',
+    title: 'Bible course certificates presented',
+    text: [
+      'Autonagar, March 8 (Andhra Jyothy): Messiah Bible College teaches the Bible as a guide to good values, said Messiah Fellowship chairman Sajja Ratna Kumar. On Sunday, at Messiah Bible College on 100 Feet Road, Jawahar Autonagar, he and college principal Sajja Jyothi presented certificates to 19 students who completed the Certificate in Theology and Diploma in Theology courses.'
+    ],
+    caption: 'College leaders Sajja Ratna Kumar and Sajja Jyothi with the students who received certificates.'
+  },
+  {
+    date: '2026-03-09', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/eenadu2.jpg', w: 384, h: 424, topic: 'Bible College',
+    title: 'Moral values through the study of Scripture',
+    text: [
+      'Autonagar, News Today: Building a society with moral values needs the study of Scripture, said Messiah Fellowship chairman Sajja Ratna Kumar. On Sunday, at the Messiah Fellowship premises on 100 Feet Road, Autonagar, graduation certificates were presented to 19 students who completed the Certificate in Theology and Diploma in Theology courses at the Bible college.',
+      'He said the Bible classes teach students moral values along with spiritual life. A special service was then held in the church. Bible college principal Jyothi and others took part.'
+    ],
+    caption: 'Sajja Ratna Kumar, Jyothi and others presenting certificates to the students.'
+  },
+  {
+    date: '2026-02-13', paper: 'Andhra Jyothy', edition: 'Andhra Pradesh Main II · Page 7',
+    img: 'images/abn3.jpg', w: 330, h: 697, topic: 'Medical camp',
+    title: 'Mega medical camp in Autonagar tomorrow',
+    text: [
+      'Autonagar, February 12 (Andhra Jyothy): A free mega medical camp will be held on the 14th of this month at Messiah Fellowship on 100 Feet Road, Jawahar Autonagar, in association with Ramesh Hospitals, said Messiah Fellowship chairman Dr. Sajja Ratna Kumar.',
+      'Speaking to reporters in Autonagar on Thursday, he said that at the camp, from 9 AM to 2 PM, people with heart, lung, dental, bone, joint, uterus, ovary, nerve, stomach, ear, nose and throat problems, BP, sugar and children’s health problems will be examined and given medicines free of cost.'
+    ]
+  },
+  {
+    date: '2026-02-13', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/eenadu3.jpg', w: 335, h: 609, topic: 'Medical camp',
+    title: 'Free mega medical camp at Messiah Fellowship church tomorrow',
+    text: [
+      'Autonagar, News Today: A free mega medical camp will be held on Saturday the 14th at Messiah Fellowship church on 100 Feet Road, Autonagar, said its chairman Sajja Ratna Kumar. Speaking at a press meet at the church on Thursday, he said that at the camp, from 9 AM to 2 PM, doctors for heart, lung, kidney, dental and joint conditions, gynaecology, pulmonology, gastroenterology, ear, nose, throat and children’s health will be available.',
+      'ECG, 2D echo, eye tests, blood pressure and diabetes tests will be done and medicines given free. Coordinator Sajja Jyothi and the staff then released the medical camp posters.'
+    ]
+  },
+  {
+    date: '2026-02-12', paper: 'Sakshi', edition: 'Vijayawada East · Page 3',
+    img: 'images/sakshi4.jpg', w: 322, h: 1056, topic: 'Medical camp',
+    title: 'Free mega medical camp tomorrow',
+    text: [
+      'Autonagar (Vijayawada East): Messiah Fellowship will hold a free mega medical camp on Saturday, said Pastor Dr. Sajja Ratna Kumar, giving the details at a press meet at the church on Thursday.',
+      'Ratna Kumar said the church has been providing medical care to the poor for the last 17 years. Besides thousands of free medical tests, it has also arranged free surgeries. There is no greater joy than serving the poor, he said. At the camp, 2D echo for heart conditions and eye tests will be done, along with tests for BP, sugar, lungs, teeth, bones, uterus, ovaries, nerves, stomach, ear, nose and throat and for young children, and medicines will be given free. Sajja Jyothi and Bible College students attended the press meet.'
+    ],
+    caption: 'Pastor Sajja Ratna Kumar releasing the medical camp poster.'
+  },
+  {
+    date: '2025-12-17', paper: 'Andhra Jyothy', edition: 'NTR Vijayawada Main · Page 7',
+    img: 'images/abn4.jpg', w: 296, h: 381, topic: 'Christmas',
+    title: 'Christmas celebrations begin in Autonagar',
+    text: [
+      'Autonagar, December 16 (Andhra Jyothy): The Christmas season has begun in Jawahar Autonagar. With only a week to go, churches are decorated with colourful lights, and Messiah Fellowship church on 100 Feet Road, Autonagar, is shining with them.'
+    ]
+  },
+  {
+    date: '2025-12-15', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/eenadu4.jpg', w: 306, h: 279, topic: 'Christmas',
+    title: 'The Christmas season',
+    text: [
+      'Patamata, News Today: The Christmas season has begun in the city. Many churches, including Messiah Fellowship in Autonagar, have been decorated with colourful lights, and Christmas trees have been set up on church grounds.'
+    ],
+    caption: 'Messiah Fellowship church lit up for Christmas.'
+  },
+  {
+    date: '2025-12-10', paper: 'Sakshi', edition: 'Vijayawada East · Page 9',
+    img: 'images/sakshi5.jpg', w: 325, h: 789, topic: 'Christmas',
+    title: 'Christmas season begins in Autonagar',
+    text: [
+      'Autonagar (Vijayawada East): The Christmas season has begun in the city. Churches are already decorated with colourful lights, and Messiah Fellowship church on 100 Feet Road, Autonagar, is glowing with them. Pastor Dr. Sajja Ratna Kumar said Christmas programmes will be celebrated in a grand way this year.'
+    ]
+  }
+];
