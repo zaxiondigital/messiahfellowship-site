@@ -11,6 +11,35 @@
    ===================================================================== */
 window.MF_NEWS = [
   {
+    date: '2026-12-13', paper: 'Sakshi', edition: 'Andhra Pradesh Main · Page 9',
+    img: 'images/news/2026-12-13-sakshi-medical-camp.webp', w: 779, h: 635, topic: 'Medical camp',
+    title: 'Free medical camp: over 1,500 patients examined, medicines worth ₹2 lakh given',
+    text: [
+      'Autonagar (Vijayawada East): The free mega medical camp held on Saturday by Messiah Fellowship church on 100 Feet Road, Autonagar, received a great response. Doctors examined more than 1,500 patients, and medicines worth ₹2 lakh were distributed.',
+      'Speaking on the occasion, Pastor Dr. Sajja Ratna Kumar said the church has been holding mega medical camps twice a year for the last 19 years. Sajja Jyothi, Lankapalli Koteswara Rao, Alluri Ravi Teja, Grace Jyothi, Mallisetti Swathi, Banka Ravi, Mamatha, Yanamala Aruna and others took part.'
+    ],
+    caption: 'People who came to the free medical camp.'
+  },
+  {
+    date: '2026-12-13', paper: 'Andhra Jyothy', edition: 'Andhra Pradesh Main II · Page 7',
+    img: 'images/news/2026-12-13-andhra-jyothy-medical-camp.webp', w: 729, h: 621, topic: 'Medical camp',
+    title: 'Tremendous response to the mega medical camp',
+    text: [
+      'Autonagar, December 12 (Andhra Jyothy): The free mega medical camp held on Saturday on the Messiah Fellowship premises on 100 Feet Road, Autonagar, received a tremendous response from the public. The organisation’s chairman Dr. Sajja Ratna Kumar inaugurated the camp.',
+      'Specialists from several corporate hospitals examined patients for heart, digestive, brain, nerve, dental, ear, nose, throat, lung, children’s and women’s health problems and gave out medicines. BP, sugar, 2D echo, hearing and eye tests were also done. The organisation’s coordinator Sajja Jyothi and many volunteers took part.'
+    ],
+    caption: 'A doctor examining patients at the mega medical camp.'
+  },
+  {
+    date: '2026-12-13', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/news/2026-12-13-eenadu-medical-camp.webp', w: 713, h: 372, topic: 'Medical camp',
+    title: 'Good response to the medical camp',
+    text: [
+      'Autonagar, News Today: The free medical camp held on Saturday at Messiah Fellowship on 100 Feet Road, Autonagar, received a good response. BP, sugar, ECG, thyroid, bone density (BMD), 2D echo and other tests were done free, and medicines were given free to those who needed them.',
+      'Speaking on the occasion, Messiah Fellowship chairman Sajja Ratna Kumar said the church holds a medical camp twice a year to stand by people in need.'
+    ]
+  },
+  {
     date: '2026-11-27', paper: 'Eenadu', edition: 'Andhra Pradesh edition · Vasundhara (women’s page)',
     img: 'images/news/2026-11-27-eenadu-jyothi-sajja.webp', w: 614, h: 1280, topic: 'Kamala Arts & Craft',
     // featured: shown full width with a highlighted quote beside the clipping
