@@ -72,22 +72,41 @@
     head.appendChild(t);
     a.appendChild(head);
 
-    var clip = el('button', 'mf-news-clip');
-    clip.type = 'button';
-    clip.setAttribute('aria-label', 'View the full ' + item.paper + ' clipping');
-    var img = el('img');
-    img.src = item.img;
-    img.alt = item.paper + ' clipping, ' + longDate(item.date) + ': ' + item.title;
-    img.loading = 'lazy';
-    img.decoding = 'async';
-    if (item.w) { img.width = item.w; img.height = item.h; }
-    clip.appendChild(img);
-    clip.appendChild(el('span', 'mf-news-zoom', 'View full size'));
-    clip.addEventListener('click', function () { openClip(item); });
+    var clip;
+    if (item.video) {                                   // TV report: video player instead of a clipping
+      a.classList.add('mf-news-card--video');
+      head.firstChild.appendChild(el('span', 'mf-news-badge', 'TV'));
+      clip = el('div', 'mf-news-video');
+      var v = el('video');
+      v.controls = true;
+      v.preload = 'none';
+      v.setAttribute('playsinline', '');
+      if (item.poster) v.poster = item.poster;
+      v.setAttribute('aria-label', item.paper + ' TV report, ' + longDate(item.date) + ': ' + item.title);
+      var src = el('source'); src.src = item.video; src.type = 'video/mp4';
+      v.appendChild(src);
+      v.addEventListener('play', function () {          // one video at a time
+        document.querySelectorAll('.mf-news video').forEach(function (o) { if (o !== v) o.pause(); });
+      });
+      clip.appendChild(v);
+    } else {
+      clip = el('button', 'mf-news-clip');
+      clip.type = 'button';
+      clip.setAttribute('aria-label', 'View the full ' + item.paper + ' clipping');
+      var img = el('img');
+      img.src = item.img;
+      img.alt = item.paper + ' clipping, ' + longDate(item.date) + ': ' + item.title;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      if (item.w) { img.width = item.w; img.height = item.h; }
+      clip.appendChild(img);
+      clip.appendChild(el('span', 'mf-news-zoom', 'View full size'));
+      clip.addEventListener('click', function () { openClip(item); });
+    }
     a.appendChild(clip);
 
     var body = el('div', 'mf-news-body');
-    body.appendChild(el('p', 'mf-news-label', 'English translation'));
+    body.appendChild(el('p', 'mf-news-label', item.video ? 'TV report · in Telugu · English summary' : 'English translation'));
     body.appendChild(el('h4', 'mf-news-title', item.title));
     var text = el('div', 'mf-news-text');
     item.text.forEach(function (p) { text.appendChild(el('p', null, p)); });

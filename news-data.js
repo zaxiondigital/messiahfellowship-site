@@ -39,6 +39,31 @@ window.MF_NEWS = [
       'Speaking on the occasion, Messiah Fellowship chairman Sajja Ratna Kumar said the church holds a medical camp twice a year to stand by people in need.'
     ]
   },
+  // ---- TV reports: "video" instead of "img"; "poster" is the cover picture ----
+  {
+    date: '2026-12-13', paper: 'Siti Cable', edition: 'Siti Cable Network · TV news · 2:52',
+    video: 'videos/news/2026-12-13-siti-cable-medical-camp.mp4', poster: 'videos/news/2026-12-13-siti-cable-medical-camp.webp', topic: 'Medical camp',
+    title: 'TV report: 19th free mega medical camp at Messiah Fellowship',
+    text: [
+      'Siti Cable’s news report on the 19th free mega medical camp held by Messiah Fellowship at its church on 100 Feet Road, Autonagar, Vijayawada. It shows the free dental camp and the doctors examining patients, with an interview with Pastor Dr. Sajja Ratna Kumar.'
+    ]
+  },
+  {
+    date: '2026-12-13', paper: 'D Channel', edition: 'D Channel · TV news · 5:00',
+    video: 'videos/news/2026-12-13-d-channel-medical-camp.mp4', poster: 'videos/news/2026-12-13-d-channel-medical-camp.webp', topic: 'Medical camp',
+    title: 'TV report: free mega medical camp in Autonagar',
+    text: [
+      'D Channel’s news report on Messiah Fellowship’s 19th free mega medical camp in Autonagar, Vijayawada. It shows the health check-ups and the cardiology desk of Aster Ramesh Hospitals, with an interview with Pastor Dr. Sajja Ratna Kumar.'
+    ]
+  },
+  {
+    date: '2026-12-13', paper: 'C Channel News', edition: 'C Channel News Vijayawada · TV news · 4:06',
+    video: 'videos/news/2026-12-13-c-channel-medical-camp.mp4', poster: 'videos/news/2026-12-13-c-channel-medical-camp.webp', topic: 'Medical camp',
+    title: 'TV report: large turnout at the free medical camp',
+    text: [
+      'C Channel News Vijayawada’s report on the 19th free mega medical camp at Messiah Fellowship, Autonagar. It shows the large number of people who came for free tests, the doctors at work and the free dental camp, with an interview with Pastor Dr. Sajja Ratna Kumar.'
+    ]
+  },
   {
     date: '2026-11-27', paper: 'Eenadu', edition: 'Andhra Pradesh edition · Vasundhara (women’s page)',
     img: 'images/news/2026-11-27-eenadu-jyothi-sajja.webp', w: 614, h: 1280, topic: 'Kamala Arts & Craft',
