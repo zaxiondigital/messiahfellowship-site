@@ -11,12 +11,22 @@
    ===================================================================== */
 window.MF_NEWS = [
   {
+    date: '2026-12-16', paper: 'Sakshi', edition: 'Vijayawada East · Page 9',
+    img: 'images/news/2026-12-16-sakshi-youth-christmas.webp', w: 381, h: 903, topic: 'Christmas',
+    title: 'Joyful Youth Christmas celebrations',
+    text: [
+      'Autonagar (Vijayawada East): Young people should take an active part in spiritual programmes, said Messiah Fellowship church pastor Sajja Ratna Kumar. On Wednesday, the Youth Christmas celebrations were held in a grand way at the church on 100 Feet Road, Autonagar, with Christmas songs and praise and worship.',
+      'Speaking on the occasion, Pastor Sajja Ratna Kumar said that true Christmas means giving meals to the poor and the elderly and offering them help. He urged young people to walk on the right path. The chief guest, Pastor John David Inja, gave the Christmas message. Joel Raj Kumar, Sajja Jyothi, Praise Jyothi, Ravi, Teja and Meghana took part.'
+    ],
+    caption: 'Young people singing and worshipping at the Youth Christmas celebrations.'
+  },
+  {
     date: '2026-12-13', paper: 'Sakshi', edition: 'Andhra Pradesh Main · Page 9',
     img: 'images/news/2026-12-13-sakshi-medical-camp.webp', w: 779, h: 635, topic: 'Medical camp',
     title: 'Free medical camp: over 1,500 patients examined, medicines worth ₹2 lakh given',
     text: [
       'Autonagar (Vijayawada East): The free mega medical camp held on Saturday by Messiah Fellowship church on 100 Feet Road, Autonagar, received a great response. Doctors examined more than 1,500 patients, and medicines worth ₹2 lakh were distributed.',
-      'Speaking on the occasion, Pastor Dr. Sajja Ratna Kumar said the church has been holding mega medical camps twice a year for the last 19 years. Sajja Jyothi, Lankapalli Koteswara Rao, Alluri Ravi Teja, Grace Jyothi, Mallisetti Swathi, Banka Ravi, Mamatha, Yanamala Aruna and others took part.'
+      'Speaking on the occasion, Pastor Dr. Sajja Ratna Kumar said the church has been holding mega medical camps twice a year for the last 19 years. Sajja Jyothi, Lankapalli Koteswara Rao, Alluri Ravi Teja, Praise Jyothi, Mallisetti Swathi, Banka Ravi, Mamatha, Yanamala Aruna and others took part.'
     ],
     caption: 'People who came to the free medical camp.'
   },
