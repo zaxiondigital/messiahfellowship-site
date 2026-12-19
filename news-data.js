@@ -11,6 +11,33 @@
    ===================================================================== */
 window.MF_NEWS = [
   {
+    date: '2026-12-19', paper: 'Andhra Jyothy', edition: 'NTR Vijayawada Main · Page 7',
+    img: 'images/news/2026-12-19-andhra-jyothy-semi-christmas.webp', w: 772, h: 500, topic: 'Christmas',
+    title: 'Semi-Christmas celebrations at Messiah Fellowship',
+    text: [
+      'Autonagar: Semi-Christmas celebrations were held in grand style on Friday at Messiah Fellowship church on 100 Feet Road, Autonagar. Messiah Fellowship chairman Dr. Sajja Ratna Kumar and coordinator Sajja Jyothi led the programme with candle-light prayers.',
+      'Dr. Ratna Kumar conveyed Christmas greetings to the Christians. The students’ performances, dance dramas and devotional songs that followed delighted everyone.'
+    ]
+  },
+  {
+    date: '2026-12-18', paper: 'Sakshi', edition: 'Vijayawada East · Page 9',
+    img: 'images/news/2026-12-18-sakshi-candle-light-service.webp', w: 342, h: 1062, topic: 'Christmas',
+    title: 'Christmas candle light service held in grand style',
+    text: [
+      'Autonagar (Vijayawada East): Jesus Christ came into the world as its light, said Messiah Fellowship church pastor Sajja Ratna Kumar. On Friday, the Christmas candle light service was held in grand style at the church on 100 Feet Road. Christians presented special Christmas prayers, cultural programmes and skits.',
+      'Speaking on the occasion, Pastor Ratna Kumar said light came into the world only through Jesus Christ. The Christians then lit candles and wished one another “Happy pre-Christmas” and “Merry Christmas”. Christians from across the city took part in the special prayers in large numbers. Sajja Jyothi, P. Ganesh, B. Ravi, Neelayya, A. Prabodha Kumar, Y. Aruna, M. Swathi and others took part.'
+    ]
+  },
+  {
+    date: '2026-12-18', paper: 'Messiah Fellowship', edition: 'Video from the service · 0:39',
+    video: 'videos/news/2026-12-18-candle-light-service.mp4', poster: 'videos/news/2026-12-18-candle-light-service.webp',
+    portrait: true, badge: 'VIDEO', label: 'Video from the service', topic: 'Christmas',
+    title: 'Christmas candle light service',
+    text: [
+      'Scenes from the Christmas candle light service at Messiah Fellowship church, Autonagar: the hall filled with worshippers holding candles, and the choir and pastors leading worship on stage.'
+    ]
+  },
+  {
     date: '2026-12-16', paper: 'Sakshi', edition: 'Vijayawada East · Page 9',
     img: 'images/news/2026-12-16-sakshi-youth-christmas.webp', w: 381, h: 903, topic: 'Christmas',
     title: 'Joyful Youth Christmas celebrations',

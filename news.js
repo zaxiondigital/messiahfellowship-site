@@ -75,8 +75,8 @@
     var clip;
     if (item.video) {                                   // TV report: video player instead of a clipping
       a.classList.add('mf-news-card--video');
-      head.firstChild.appendChild(el('span', 'mf-news-badge', 'TV'));
-      clip = el('div', 'mf-news-video');
+      head.firstChild.appendChild(el('span', 'mf-news-badge', item.badge || 'TV'));
+      clip = el('div', 'mf-news-video' + (item.portrait ? ' mf-news-video--portrait' : ''));
       var v = el('video');
       v.controls = true;
       v.preload = 'none';
@@ -106,7 +106,7 @@
     a.appendChild(clip);
 
     var body = el('div', 'mf-news-body');
-    body.appendChild(el('p', 'mf-news-label', item.video ? 'TV report · in Telugu · English summary' : 'English translation'));
+    body.appendChild(el('p', 'mf-news-label', item.video ? (item.label || 'TV report · in Telugu · English summary') : 'English translation'));
     body.appendChild(el('h4', 'mf-news-title', item.title));
     var text = el('div', 'mf-news-text');
     item.text.forEach(function (p) { text.appendChild(el('p', null, p)); });
