@@ -11,6 +11,26 @@
    ===================================================================== */
 window.MF_NEWS = [
   {
+    date: '2026-12-22', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/news/2026-12-22-eenadu-christmas-kits.webp', w: 656, h: 619, topic: 'Christmas outreach',
+    title: 'Service programmes that stand by the poor',
+    text: [
+      'Autonagar, News Today: Messiah Fellowship carries out its service programmes to stand by the poor in society, said its chairman Sajja Ratna Kumar. To mark Christmas, he and coordinator Sajja Jyothi distributed kits of daily essentials worth ₹1.5 lakh to 100 poor people at Messiah Fellowship on 100 Feet Road, Autonagar. He said the programme is held every year for Christmas.',
+      'Coordinator Sajja Jyothi said the path of service that Christ showed is one to follow, and called on everyone to help the poor with whatever they have. Members and staff of the organisation took part.'
+    ],
+    caption: 'Sajja Ratna Kumar and Jyothi handing over a kit of daily essentials.'
+  },
+  {
+    date: '2026-12-21', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/news/2026-12-21-eenadu-semi-christmas.webp', w: 1048, h: 557, topic: 'Christmas',
+    title: 'Semi-Christmas celebrations',
+    text: [
+      'Vijayawada City: People should make their own the love, kindness, compassion and spirit of service towards others that Jesus Christ taught, and help society progress, said the city’s Deputy Mayor Chennupati Kantisri. Semi-Christmas celebrations were held on Sunday at the Metropolitan Mission Church in Petengelpeta, 3rd Division. Corporator Usharani, TDP leader Gandhi, division party president Kothapalli Ramesh and others took part.',
+      'Autonagar: Celebrations were also held at Messiah Fellowship, with a candle light prayer.'
+    ],
+    caption: 'Prayer at Messiah Fellowship, Autonagar (right); Deputy Mayor Kantisri with children (left).'
+  },
+  {
     date: '2026-12-19', paper: 'Andhra Jyothy', edition: 'NTR Vijayawada Main · Page 7',
     img: 'images/news/2026-12-19-andhra-jyothy-semi-christmas.webp', w: 772, h: 500, topic: 'Christmas',
     title: 'Semi-Christmas celebrations at Messiah Fellowship',
