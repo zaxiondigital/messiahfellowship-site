@@ -11,6 +11,18 @@
    ===================================================================== */
 window.MF_NEWS = [
   {
+    date: '2026-12-24', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR) · Page 3',
+    img: 'images/news/2026-12-24-eenadu-tailoring-training.webp', w: 857, h: 1009, topic: 'Kamala Arts & Craft',
+    title: 'Helping women grow, standing by them: free tailoring training opens the way to a better income',
+    text: [
+      'Autonagar, News Today: The Kamala Arts and Training Centre works to help women progress financially and support their families. It trains poor women on sewing machines free of cost and also gives them free machines, showing them a way to earn a living. Many women trained here now stand on their own feet and support their families.',
+      '“I earn ₹15,000 a month”: “I took the tailoring training last year. With the machine the organisers gave me free, I opened a tailoring shop in Patamata. After all expenses, I earn about ₹10,000 to ₹15,000 a month.” – Lakshmi, Patamata',
+      '“My family has security”: “I took the free training and now do tailoring at home. I stand on my own feet and earn up to ₹15,000 a month. It gives me great confidence.” – Rajeswari, Yanamalakuduru',
+      '“We have trained 2,000 women”: “We run this centre on 100 Feet Road, Autonagar, with the help of my husband, Messiah Fellowship chairman Sajja Ratna Kumar, so that women can progress financially. So far, in 19 batches, we have given free tailoring training to 2,000 women and sewing machines to 1,200.” – Sajja Jyothi, Training Centre Coordinator'
+    ],
+    caption: 'Women stitching clothes at the training centre.'
+  },
+  {
     date: '2026-12-22', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
     img: 'images/news/2026-12-22-eenadu-christmas-kits.webp', w: 656, h: 619, topic: 'Christmas outreach',
     title: 'Service programmes that stand by the poor',
