@@ -11,6 +11,26 @@
    ===================================================================== */
 window.MF_NEWS = [
   {
+    date: '2026-12-26', paper: 'Andhra Jyothy', edition: 'NTR Vijayawada Main · Page 7',
+    img: 'images/news/2026-12-26-andhra-jyothy-christmas.webp', w: 1211, h: 1075, topic: 'Christmas',
+    title: 'Jesus Christ, the Saviour of the world',
+    text: [
+      'Grand Christmas celebrations · Special prayers by Christians · Churches decorated with electric lights',
+      'Autonagar, December 25 (Andhra Jyothy): Jesus Christ was born into this world as its Saviour, said Messiah Fellowship church chairman Dr. Sajja Ratna Kumar and coordinator Sajja Jyothi. Christmas was celebrated in grand style on Friday at Messiah Fellowship church on 100 Feet Road, Jawahar Autonagar. Giving the Christmas message, they called on Christians to go forward in the path of Jesus Christ.',
+      'The dance drama on the birth of Christ, the devotional songs and the cultural programmes presented by students and children delighted everyone. Representatives A. Apoorva, M. Myagna, A. Ravi Teja, P. Prasanna, A. Tanuja, B. Indira, D. Keziah and P. Swarna took part.',
+      'Patamata: Christmas is a symbol of love, peace, compassion, forgiveness and sacrifice, said 18th Division corporator Pathan Hayath Khan. He joined Christian elders in special prayers at the church on Gottipati Brahmayya Street, Ayyappa Nagar, and called on everyone to practise the love, kindness, service and brotherhood that Jesus Christ taught. Leaders Medarametla Narayana, MD Khaleel, Veeramachaneni Ranga Rao and Kode Sambasiva Rao and a large number of local people took part.'
+    ],
+    caption: 'Dr. Sajja Ratna Kumar and Jyothi giving the Christmas message at Messiah Fellowship church, Autonagar; children dancing at the church.'
+  },
+  {
+    date: '2026-12-26', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR)',
+    img: 'images/news/2026-12-26-eenadu-christmas.webp', w: 581, h: 521, topic: 'Christmas',
+    title: 'Christmas message at Messiah Fellowship',
+    text: [
+      'Photo news: Messiah Fellowship chairman Sajja Ratna Kumar giving the message.'
+    ]
+  },
+  {
     date: '2026-12-24', paper: 'Eenadu', edition: 'Andhra Pradesh edition (Amaravati NTR) · Page 3',
     img: 'images/news/2026-12-24-eenadu-tailoring-training.webp', w: 857, h: 1009, topic: 'Kamala Arts & Craft',
     title: 'Helping women grow, standing by them: free tailoring training opens the way to a better income',
